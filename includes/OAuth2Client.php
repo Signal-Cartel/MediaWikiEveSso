@@ -83,9 +83,9 @@ class OAuth2ClientHooks {
 			'active' => false
 		);
 		if( $inExt ) {
-			$links['user-menu']['anon_oauth_login']['href'] = Skin::makeSpecialUrlSubpage( 'OAuth2Client', 'redirect' );
+			$links['user-menu']['anon_oauth_login']['href'] = \MediaWiki\Skin\Components\SkinComponentUtils::makeSpecialUrlSubpage( 'OAuth2Client', 'redirect' );
 		} else {
-			$links['user-menu']['anon_oauth_login']['href'] = Skin::makeSpecialUrlSubpage(
+			$links['user-menu']['anon_oauth_login']['href'] = \MediaWiki\Skin\Components\SkinComponentUtils::makeSpecialUrlSubpage(
 				'OAuth2Client',
 				'redirect',
 				wfArrayToCGI( array( 'returnto' => $page ) )
